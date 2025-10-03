@@ -1,0 +1,527 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container-logo {
+    background-color: #2C2C2C;
+    display: flex;
+    padding: 10px;
+}
+.logo {
+    margin-left: 200px;
+}
+.search {
+    margin-left: 1200px;
+    margin-top: 20px;
+}
+.container-banner-principal {
+    background-image: url(../assets/images/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 854px;
+}
+.titulo-banner {
+    color: white;
+}
+.titulo-music {
+    padding-top: 500px;
+    font-size: 80px;
+    font-family: "Oswald", sans-serif;
+    font-weight: lighter;
+}
+.parrafo-music {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    line-height: 23px;
+    color: rgb(184, 182, 182);
+    padding: 10px;
+}
+.titulo-music,
+.parrafo-music,
+.btn {
+    margin-left: 300px;
+}
+.btn{
+    background-color: #FF6309;
+    padding: 15px 30px;
+    padding-top:20px ;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container-tour {
+    background-color: #FF6309;
+}
+.container-dance {
+    text-align: center;
+}
+.container-dance h2 {
+    font-size: 100px;
+    font-family: "Oswald", sans-serif;
+    color: white;
+}
+.subtitle {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+}
+.cards {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 100px;
+    color:white;
+    font-family: "Montserrat", sans-serif;
+}
+.card-body {
+    background-color: #2C2C2C;
+    padding: 21px;
+    margin-top: -10px;
+    width:330px;
+}
+.card-body h3 {
+    font-family: "Oswald", sans-serif;
+}
+.card-body p {
+    font-family: "Montserrat", sans-serif;
+}
+.pricing {
+    background-color: #2C2C2C;
+    height: 1000px;
+}
+.container-pricing {
+    color:white;
+    text-align: center;
+}
+.container-pricing h2 {
+    font-family: "Oswald", sans-serif;
+    font-size: 100px;
+    padding: 10px;
+}
+.subtitle{
+    color:rgb(184, 182, 182);
+    font-size: 20px;
+}
+.price-card{
+    justify-content: space-evenly;
+    background-color: #FF6309;
+    height: 400px;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 100px;
+}
+.price-card h3 {
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    margin-top: 10px;
+}
+.price-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    justify-content: space-between;
+}
+.price-cards {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 50px;
+}
+.price {
+    background-color: #2C2C2C;
+    padding: 15px 100px;
+}
+.container-fin {
+    background-color:#FF6309;
+    text-align: center;
+    color:rgb(211, 211, 211);
+    padding: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+@media (min-width: 352px) and (max-width: 480px) {
+    .container-logo {
+        flex-direction: column;
+        align-items: center;
+        padding: 5px;
+    }
+    .logo, .search {
+        margin: 8px 0;
+        margin-left: 0;
+    }
+    .search {
+        margin-top: 10px;
+    }
+    .container-banner-principal {
+        height: 400px;
+        background-size: cover;
+    }
+    .titulo-music {
+        padding-top: 120px;
+        font-size: 40px;
+        margin-left: 0;
+        text-align: center;
+    }
+    .parrafo-music {
+        font-size: 16px;
+        margin-left: 0;
+        text-align: center;
+    }
+    .btn {
+        margin-left: 100px;
+        padding: 10px 20px;
+        font-size: 16px;
+        text-align: center;
+    }
+    .cards, .price-cards {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+    .card-body, .price-card {
+        width: 93.5%;
+        margin-bottom: 15px;
+        padding: 10px;
+    }
+    .card img {
+        width: 100%;
+    }
+    .pricing {
+        height: 1800px;
+    }
+    .container-dance h2,
+    .container-pricing h2 {
+        font-size: 40px;
+        padding: 5px;
+    }
+    .subtitle {
+        font-size: 16px;
+    }
+    .price {
+        padding: 10px 10px;
+        font-size: 18px;
+    }
+    .container-fin {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+    .container-logo {
+        flex-direction: column;
+        align-items: center;
+        padding: 8px;
+    }
+    .logo, .search {
+        margin: 12px 0;
+        margin-left: 0;
+    }
+    .search {
+        margin-top: 12px;
+    }
+    .container-banner-principal {
+        height: 600px;
+        background-size: cover;
+    }
+    .titulo-music {
+        padding-top: 180px;
+        font-size: 60px;
+        margin-left: 0;
+        text-align: center;
+    }
+    .parrafo-music {
+        font-size: 18px;
+        margin-left: 0;
+        text-align: center;
+    }
+    .btn {
+        margin-left: 187px;
+        padding: 12px 24px;
+        font-size: 18px;
+        text-align: center;
+    }
+    .cards, .price-cards {
+        flex-direction: column;
+        align-items: center;
+        padding: 30px;
+    }
+    .card-body, .price-card {
+        width: 92.3%;
+        margin-bottom: 20px;
+        padding: 16px;
+    }
+    .card img {
+        width: 100%;
+    }
+    .pricing {
+        height: auto;
+        min-height: 1200px;
+    }
+    .container-dance h2,
+    .container-pricing h2 {
+        font-size: 60px;
+        padding: 8px;
+    }
+    .subtitle {
+        font-size: 18px;
+    }
+    .price {
+        padding: 12px 24px;
+        font-size: 20px;
+    }
+    .container-fin {
+        padding: 14px;
+        font-size: 16px;
+    }
+}
+@media (min-width: 769px) and (max-width: 920px) {
+    body {
+        margin: 0;
+        padding: 0;
+    }
+    .container-logo {
+        flex-direction: row;
+        align-items: center;
+        padding: 10px;
+    }
+    .logo {
+        margin-left: 60px;
+    }
+    .search {
+        margin-left: 400px;
+        margin-top: 10px;
+    }
+    .container-banner-principal {
+        height: 700px;
+        background-size: cover;
+    }
+    .titulo-music {
+        padding-top: 250px;
+        font-size: 70px;
+        margin-left: 80px;
+        text-align: left;
+    }
+    .parrafo-music {
+        font-size: 19px;
+        margin-left: 80px;
+        text-align: left;
+    }
+    .btn {
+        margin-left: 80px;
+        padding: 14px 28px;
+        font-size: 17px;
+        text-align: left;
+    }
+    .cards, .price-cards {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: flex-start;
+        padding: 40px;
+    }
+    .card-body, .price-card {
+        width: 72%;
+        margin-bottom: 20px;
+        padding: 18px;
+    }
+    .card-body {
+        display: inline-flex;
+        flex-direction: column;
+    }
+    .card {
+        gap: 20px;
+    }
+    .card img {
+        width: 200px;
+    }
+    .pricing {
+        min-height: 1000px;
+        height: auto;
+    }
+    .container-dance h2,
+    .container-pricing h2 {
+        font-size: 80px;
+        padding: 10px;
+    }
+    .subtitle {
+        font-size: 19px;
+    }
+    .price {
+        padding: 14px 40px;
+        font-size: 21px;
+    }
+    .price-card {
+        display: inline-block;
+        margin: 10px;
+        line-height: 30px;
+        flex-direction: column;
+    }
+    .container-fin {
+        padding: 16px;
+        font-size: 17px;
+    }
+}
+@media (min-width: 921px) and (max-width: 1279px) {
+    .container-logo {
+        flex-direction: row;
+        align-items: center;
+        padding: 12px;
+    }
+    .logo {
+        margin-left: 120px;
+    }
+    .search {
+        margin-left: 400px;
+        margin-top: 18px;
+    }
+    .container-banner-principal {
+        height: 800px;
+        background-size: cover;
+    }
+    .titulo-music {
+        padding-top: 350px;
+        font-size: 75px;
+        margin-left: 180px;
+        text-align: left;
+    }
+    .parrafo-music {
+        font-size: 20px;
+        margin-left: 180px;
+        text-align: left;
+    }
+    .btn {
+        margin-left: 180px;
+        padding: 15px 32px;
+        font-size: 18px;
+        text-align: left;
+    }
+    .cards, .price-cards {
+        flex-direction: row;
+        justify-content: space-evenly;
+        align-items: flex-start;
+        padding: 60px;
+    }
+    .card-body, .price-card {
+        width: 68%;
+        margin-bottom: 20px;
+        padding: 20px;
+    }
+    .card img {
+        width: 220px;
+    }
+    .card-body {
+        display: inline-flex;
+        flex-direction: column;
+    }
+    .card {
+        gap: 20px;
+    }
+    .pricing {
+        min-height: 1100px;
+        height: auto;
+    }
+    .container-dance h2,
+    .container-pricing h2 {
+        font-size: 90px;
+        padding: 12px;
+    }
+    .price-card {
+        display: inline-block;
+        margin: 20px;
+        line-height: 40px;
+        flex-direction: column;
+    }
+    .subtitle {
+        font-size: 20px;
+        padding: 20px;
+    }
+    .price {
+        padding: 16px 60px;
+        font-size: 22px;
+    }
+    .container-fin {
+        padding: 18px;
+        font-size: 18px;
+    }
+}
+@media (min-width: 1280px) {
+    .container-logo {
+        flex-direction: row;
+        align-items: center;
+        padding: 14px;
+    }
+    .logo {
+        margin-left: 200px;
+    }
+    .search {
+        margin-left: 700px;
+        margin-top: 20px;
+    }
+    .container-banner-principal {
+        height: 854px;
+        background-size: cover;
+    }
+    .titulo-music {
+        padding-top: 500px;
+        font-size: 80px;
+        margin-left: 300px;
+        text-align: left;
+    }
+    .parrafo-music {
+        font-size: 20px;
+        margin-left: 300px;
+        text-align: left;
+    }
+    .btn {
+        margin-left: 300px;
+        padding: 15px 30px;
+        font-size: 20px;
+        text-align: left;
+    }
+    .cards, .price-cards {
+        flex-direction: row;
+        justify-content: space-evenly;
+        align-items: flex-start;
+        padding: 100px;
+    }
+    .card-body, .price-card {
+        width: 210px;
+        margin-bottom: 20px;
+        padding: 21px;
+    }
+    .card-body {
+        display: inline-flex;
+        flex-direction: column;
+    }
+    .card {
+        gap: 20px;
+    }
+    .card img {
+        width: 250px;
+    }
+    .pricing {
+        min-height: 1000px;
+        height: auto;
+    }
+    .container-dance h2,
+    .container-pricing h2 {
+        font-size: 100px;
+        padding: 10px;
+    }
+    .price-card {
+        display: flex;
+        margin: 20px;
+        line-height: 40px;
+        flex-direction: column;
+    }
+    .subtitle {
+        font-size: 20px;
+        padding: 20px;
+    }
+    .price {
+        padding: 15px 100px;
+        font-size: 22px;
+    }
+    .container-fin {
+        padding: 20px;
+        font-size: 18px;
+    }
+}
